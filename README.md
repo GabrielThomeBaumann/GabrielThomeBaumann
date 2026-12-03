@@ -1,8 +1,8 @@
 ## Bem-vindo(a) ao perfil do Gabriel Thomé B. 😁
 
-<div>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=GabrielThomeBaumann&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=GabrielThomeBaumann&layout=compact&langs_count=6&theme=tokyonight" alt="Linguagens mais usadas"/>
+<div align="center">
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GabrielThomeBaumann&theme=tokyonight" alt="Estatísticas do GitHub"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GabrielThomeBaumann&theme=tokyonight" alt="Linguagens mais usadas"/>
 </div>
 
 <div style="display: inline_block"><br>
